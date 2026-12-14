@@ -1,1 +1,1 @@
-# Lab 6 Git & GitHub
+# Noi dung tu nhanh-conflict
