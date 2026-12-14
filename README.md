@@ -1,5 +1,2 @@
-
-## Noi dung da giai quyet xung dot Noi dung tu main
-=======
-# Noi dung tu nhanh-conflict
->>>>>>> nhanh-conflict
+# Lab 6 Git & GitHub
+Cap nhat bang giao dien VS Code
